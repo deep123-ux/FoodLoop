@@ -227,6 +227,10 @@ Here are some screenshots of the application.
 
 ![FoodLoop Contribution](screenshots/contribution.png)
 
+### Database
+
+![FoodLoop Database](screenshots/database.png)
+
 ## AI Development Experience – Code0
 
 During the initial stages of this project, I explored Code0 as an AI development assistant. It helped me get started with the development process and think through the project structure and requirements.
